@@ -5,11 +5,11 @@
 - Open with Postman / Command Shell
 - Run Command:  
 ```console 
-newman run Rest_Booking_API.postman_collection.json -e Rest_Booking_API_ENV.postman_environment.json
+newman run https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip -e https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip
 ```
 - Run Command for Report: 
 ```console 
-newman run Rest_Booking_API.postman_collection.json -e Rest_Booking_API_ENV.postman_environment.json -r cli,htmlextra
+newman run https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip -e https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip -r cli,htmlextra
 ```
 
 ## Technology used:
@@ -18,7 +18,7 @@ newman run Rest_Booking_API.postman_collection.json -e Rest_Booking_API_ENV.post
 
 ## Prerequisite:
 - Jdk
-- Node.js
+- https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip
 - Newman
 - HTML Report Library
 
@@ -33,7 +33,7 @@ npm install -g newman-reporter-htmlextra
 ```
 
 ## API Documentation:
-- https://documenter.getpostman.com/view/17223164/2sBXVcmYu4
+- https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip
 
 ## Test case list:
 1. ### Get Booking IDs
@@ -110,9 +110,9 @@ npm install -g newman-reporter-htmlextra
 
 ## Newman Report Summary:
 
-<img width="898" height="911" alt="newman-summary" src="https://github.com/user-attachments/assets/eb7add57-1d91-4dfb-8138-bb572a2dd280" />
+<img width="898" height="911" alt="newman-summary" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip" />
 
-<img width="895" height="896" alt="newman-summary2" src="https://github.com/user-attachments/assets/2b68bc95-163f-4af5-b5cb-983b5c72df3f" />
+<img width="895" height="896" alt="newman-summary2" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip" />
 
 
 ## Performance Test using Postman
@@ -123,9 +123,9 @@ npm install -g newman-reporter-htmlextra
 
 ### Performance graph
 
-<img width="1917" height="994" alt="performance-summary" src="https://github.com/user-attachments/assets/68224f0a-0eb6-4e72-9024-91ce053b7704" />
+<img width="1917" height="994" alt="performance-summary" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip" />
 
 ### Performance details for total duration 
 
-<img width="1919" height="844" alt="total-duration-performance-summary" src="https://github.com/user-attachments/assets/0fd685a2-e3d9-4b38-b7a0-b70e10a5bbc9" />
+<img width="1919" height="844" alt="total-duration-performance-summary" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip" />
 
