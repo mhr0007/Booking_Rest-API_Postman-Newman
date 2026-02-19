@@ -5,11 +5,11 @@
 - Open with Postman / Command Shell
 - Run Command:  
 ```console 
-newman run https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip -e https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip
+newman run https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/Postman-AP-Newman-Booking-Rest-potoo.zip -e https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/Postman-AP-Newman-Booking-Rest-potoo.zip
 ```
 - Run Command for Report: 
 ```console 
-newman run https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip -e https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip -r cli,htmlextra
+newman run https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/Postman-AP-Newman-Booking-Rest-potoo.zip -e https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/Postman-AP-Newman-Booking-Rest-potoo.zip -r cli,htmlextra
 ```
 
 ## Technology used:
@@ -18,7 +18,7 @@ newman run https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/h
 
 ## Prerequisite:
 - Jdk
-- https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip
+- https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/Postman-AP-Newman-Booking-Rest-potoo.zip
 - Newman
 - HTML Report Library
 
@@ -33,7 +33,7 @@ npm install -g newman-reporter-htmlextra
 ```
 
 ## API Documentation:
-- https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip
+- https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/Postman-AP-Newman-Booking-Rest-potoo.zip
 
 ## Test case list:
 1. ### Get Booking IDs
@@ -110,9 +110,9 @@ npm install -g newman-reporter-htmlextra
 
 ## Newman Report Summary:
 
-<img width="898" height="911" alt="newman-summary" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip" />
+<img width="898" height="911" alt="newman-summary" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/Postman-AP-Newman-Booking-Rest-potoo.zip" />
 
-<img width="895" height="896" alt="newman-summary2" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip" />
+<img width="895" height="896" alt="newman-summary2" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/Postman-AP-Newman-Booking-Rest-potoo.zip" />
 
 
 ## Performance Test using Postman
@@ -123,9 +123,9 @@ npm install -g newman-reporter-htmlextra
 
 ### Performance graph
 
-<img width="1917" height="994" alt="performance-summary" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip" />
+<img width="1917" height="994" alt="performance-summary" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/Postman-AP-Newman-Booking-Rest-potoo.zip" />
 
 ### Performance details for total duration 
 
-<img width="1919" height="844" alt="total-duration-performance-summary" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/AP-Postman-Newman-Booking-Rest-2.2.zip" />
+<img width="1919" height="844" alt="total-duration-performance-summary" src="https://github.com/mhr0007/Booking_Rest-API_Postman-Newman/raw/refs/heads/master/newman/Postman-AP-Newman-Booking-Rest-potoo.zip" />
 
